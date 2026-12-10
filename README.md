@@ -15,17 +15,7 @@ Focado na construção de APIs REST robustas utilizando o ecossistema Spring (Bo
 
 Antes de programar, ensinei — atuei como instrutor de tecnologia, o que moldou a forma como estudo e trabalho hoje: aprendo rápido, comunico ideias técnicas com clareza e mantenho a organização mesmo em problemas complexos. Também já passei por uma função administrativa, o que reforçou ainda mais minha disciplina e comunicação.
 
-Hoje, como estudante de Ciência da Computação (3º período) na Unipê, coloco a teoria em prática construindo aplicações reais: desde APIs REST com autenticação JWT e controle de acesso por roles, até modelagem de bancos relacionais e integrações com serviços externos. Gosto de entender o "porquê" por trás de cada padrão que aplico — não só copiar solução pronta.
-
-###
-
-<br><h2>🚀 Projetos em destaque</h2>
-
-<div align="left">
-
-🛒 **[CoreX]((https://github.com/luizhrx/e-commerce))** — Aplicação full-stack de e-commerce: backend em Java + Spring Boot (Spring Security com JWT, PostgreSQL/MySQL) e frontend em React + TypeScript + Tailwind CSS.
-
-</div>
+Hoje, como estudante de Ciência da Computação (4º período) na Unipê, coloco a teoria em prática construindo aplicações reais: desde APIs REST com autenticação JWT e controle de acesso por roles, até modelagem de bancos relacionais e integrações com serviços externos. Gosto de entender o "porquê" por trás de cada padrão que aplico — não só copiar solução pronta.
 
 ###
 
